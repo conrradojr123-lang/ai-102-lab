@@ -20,3 +20,9 @@ Jornalista com 250 milhões de views estudando engenharia de IA. O certificado �
 - [ ] Exame AI-102 completo (USD 165)
 - [ ] Lab prático com Azure OpenAI
 - [ ] Série de conteúdo: IA em 22 segundos
+
+---
+
+## Mapa do ecossistema
+
+Visão completa dos nove repositórios: [MAPA.md](MAPA.md) — hub central em [brasil-soberano](https://github.com/conrradojr123-lang/brasil-soberano/blob/main/MAPA.md).
